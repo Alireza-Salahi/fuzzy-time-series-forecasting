@@ -58,6 +58,5 @@ Configurations were selected to balance forecasting accuracy against rule-base i
 ├── results/
 │   ├── figures/        # Saved heatmaps, MF plots, and forecast charts
 │   └── flrg_tables/    # Exported FLRG CSV rule tables
-├── src/                # (Optional) Modular FTS implementation
 ├── requirements.txt
 └── README.md
